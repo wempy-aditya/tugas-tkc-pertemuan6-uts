@@ -1,0 +1,22 @@
+# Flask Web Framework
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Deep Learning & ML
+tensorflow==2.15.0
+numpy==1.24.3
+pandas==2.1.4
+
+# Image Processing
+opencv-python==4.8.1.78
+Pillow==10.1.0
+
+# HNSW for Fast Similarity Search
+hnswlib==0.8.0
+
+# Additional utilities
+tqdm==4.66.1
+scikit-learn==1.3.2
+
+# Optional: GPU Support (uncomment if you have CUDA)
+# tensorflow-gpu==2.15.0
